@@ -1,0 +1,11 @@
+<!DOCTYPE html><html lang='ru'><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Для моего любимого ❤️</title>
+<style>body{margin:0;background:linear-gradient(#ffd6e7,#fff);font-family:Arial;overflow:hidden}.card{max-width:520px;margin:8vh auto;background:#ffffffd9;padding:28px;border-radius:20px;text-align:center}.heart{position:fixed;bottom:-20px;animation:f 8s linear infinite}@keyframes f{to{transform:translateY(-110vh)}}button{padding:12px 20px;border:none;border-radius:20px;background:#ff6fa5;color:#fff;margin:6px}input{padding:10px}</style><body><div id=c class=card></div><script>
+for(let i=0;i<40;i++){let h=document.createElement('div');h.className='heart';h.textContent='💖';h.style.left=Math.random()*100+'vw';h.style.animationDuration=(5+Math.random()*5)+'s';document.body.appendChild(h);}
+const p=[
+`<h1>Привет, любимый ❤️</h1><p>Этот маленький квест я сделала специально для тебя.</p><button onclick=n()>Начать</button>`,
+`<h2>Кто самый лучший парень на свете?</h2><button onclick=n()>Это я 😎</button><button onclick="alert('Неправильно 😏 Подумай ещё.')">Кто-то другой</button>`,
+`<h2>Как ты думаешь, как сильно я тебя люблю?</h2><button onclick="alert('Нет 😊')">Немножко</button><button onclick="alert('Ещё сильнее ❤️')">Очень</button><button onclick=n()>Бесконечно 💖</button>`,
+`<h2>Введи своё имя ❤️</h2><input id=nm><br><button onclick=ch()>Дальше</button>`,
+`<h1>Для тебя 💌</h1><p>Спасибо, что ты появился в моей жизни.<br>Спасибо за твою заботу, поддержку и улыбку.<br><br><b>Я очень сильно тебя люблю ❤️</b><br>И хочу, чтобы ты всегда помнил, как ты дорог мне.</p><button onclick=fin()>Последний секрет</button>`];
+let i=0;c.innerHTML=p[0];function n(){c.innerHTML=p[++i]}function ch(){if(nm.value.trim().length>1)n();else alert('Напиши своё имя ❤️')}function fin(){c.innerHTML='<h1>💖</h1><h2>Главный приз</h2><p>Теперь иди ко мне за самым крепким объятием и поцелуем 😘<br><br>Люблю тебя бесконечно ❤️</p>'}
+</script>
